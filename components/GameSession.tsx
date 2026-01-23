@@ -131,10 +131,10 @@ export const GameSession: React.FC<GameSessionProps> = ({ onGameOver }) => {
         </div>
       </div>
 
-      {/* Game Area */}
-      <div className="flex-1 flex flex-col md:flex-row gap-4 relative">
+      {/* Game Area - Always Row Layout */}
+      <div className="flex-1 flex flex-row gap-2 md:gap-4 relative w-full">
         <div className="absolute inset-0 flex items-center justify-center pointer-events-none z-0 opacity-5">
-           <span className="text-[20rem] font-black text-slate-500">VS</span>
+           <span className="text-[10rem] md:text-[20rem] font-black text-slate-500">VS</span>
         </div>
 
         <GameCard 

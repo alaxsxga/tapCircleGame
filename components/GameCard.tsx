@@ -19,7 +19,7 @@ export const GameCard: React.FC<GameCardProps> = ({
   // If not visible (during the 0.5s delay), render an empty placeholder to maintain layout
   if (!isVisible || !type) {
     return (
-      <div className="flex-1 h-full min-h-[40vh] md:min-h-full flex items-center justify-center border-4 border-slate-800/50 rounded-2xl bg-slate-800/20 m-2 transition-all duration-300">
+      <div className="flex-1 h-full min-h-[50vh] md:min-h-full flex items-center justify-center border-4 border-slate-800/50 rounded-2xl bg-slate-800/20 m-1 md:m-2 transition-all duration-300">
         <div className="w-16 h-16 opacity-0" />
       </div>
     );
@@ -31,7 +31,7 @@ export const GameCard: React.FC<GameCardProps> = ({
     <div 
       onClick={onClick}
       className={`
-        flex-1 h-full min-h-[40vh] md:min-h-full m-2
+        flex-1 h-full min-h-[50vh] md:min-h-full m-1 md:m-2
         flex items-center justify-center 
         rounded-2xl cursor-pointer select-none
         transition-all duration-100
@@ -44,14 +44,12 @@ export const GameCard: React.FC<GameCardProps> = ({
       <div className="transform transition-transform duration-200 animate-pop-in">
         {isCircle ? (
           <Circle 
-            size={140} 
-            className="text-emerald-400 drop-shadow-[0_0_15px_rgba(52,211,153,0.6)]" 
+            className="w-24 h-24 sm:w-32 sm:h-32 md:w-40 md:h-40 text-emerald-400 drop-shadow-[0_0_15px_rgba(52,211,153,0.6)]" 
             strokeWidth={3}
           />
         ) : (
           <X 
-            size={140} 
-            className="text-rose-500 drop-shadow-[0_0_15px_rgba(244,63,94,0.6)]" 
+            className="w-24 h-24 sm:w-32 sm:h-32 md:w-40 md:h-40 text-rose-500 drop-shadow-[0_0_15px_rgba(244,63,94,0.6)]" 
             strokeWidth={3}
           />
         )}

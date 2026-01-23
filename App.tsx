@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { GameSession } from './components/GameSession';
 import { Button } from './components/Button';
 import { GameState } from './types';
-import { Play, RotateCcw, MousePointer2, Info } from 'lucide-react';
+import { Play, RotateCcw, MousePointer2, Info, Timer } from 'lucide-react';
 
 const App: React.FC = () => {
   const [gameState, setGameState] = useState<GameState>('start');
@@ -46,6 +46,10 @@ const App: React.FC = () => {
             <div className="flex items-start space-x-3">
               <Info className="text-cyan-400 shrink-0 mt-1" size={20} />
               <p className="text-slate-300">每回合間會有 <strong className="text-white">0.5秒</strong> 的延遲。</p>
+            </div>
+            <div className="flex items-start space-x-3">
+              <Timer className="text-orange-400 shrink-0 mt-1" size={20} />
+              <p className="text-slate-300">總共二十秒，時間內盡量點擊圈圈。</p>
             </div>
           </div>
 
